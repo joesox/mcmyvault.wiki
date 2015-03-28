@@ -1,5 +1,5 @@
 More than a Minecraft (MC) Backup Manager, it also works with other MC utilites (thanks to mcmap2 and eihort (bundled in Windows setup file) to act as a mapper and world viewer. Manage your Minecraft worlds from this single app. The backup is stored in a zip file saving some disk space and better portability
-|| http://joeswammi.com/mcmyvault/images/MCMyVault1518_339x171.png || http://joeswammi.com/mcmyvault/images/MCMyVault1518tp_339x171.png ||<wiki:video height="171" width="200" url="http://www.youtube.com/watch?v=EN-Z6jpDxlk"/> ||
+![](http://joeswammi.com/mcmyvault/images/MCMyVault1518_339x171.png)
 ----
 *DOWNLOAD HERE:* [https://dl.dropboxusercontent.com/u/60712778/MCMyVaultsetup1_7_5_1.exe version1.7.5.1-DropBox]
 MD5: 19d57a93efb632ab85053916a35da97d 
