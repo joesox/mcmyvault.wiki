@@ -35,7 +35,9 @@ This is an Open Source Project 'As Is' program (You can join the project if you 
 These two get bundled with the MCMyVault Windows setup file. As far as I know, this is not breaking any of their licenses but please let me know if that is not the case.
 {|
 |YOU CAN DOWNLOAD mcmap2 here: http://wrim.pl/mcmap/
+|-
 |YOU CAN DOWNLOAD eihort here: https://bitbucket.org/lloigor/eihort/
+|-
 |Minecraft wiki Backup_utilities page http://www.minecraftwiki.net/wiki/Programs_and_editors/Backup_utilities
 |}
 
