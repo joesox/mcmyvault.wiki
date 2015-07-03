@@ -1,4 +1,4 @@
-// MCMyVault v1.8.7.0
+<nowiki>// MCMyVault v1.8.7.0
 // by JPSIII
 // Copyright 2012-2015. All Rights Reserved
 // YOU CAN DOWNLOAD mcmap2 here:
@@ -116,3 +116,4 @@ Please check your Settings tab and validate each location path. Click Save butto
 "Show Hidden Files" setting may need to be enabled on your Windows 
 computer before running.
 ***
+</nowiki>
