@@ -1,4 +1,4 @@
-<nowiki>// MCMyVault v1.8.7.0
+// MCMyVault v1.8.7.0
 // by JPSIII
 // Copyright 2012-2015. All Rights Reserved
 // YOU CAN DOWNLOAD mcmap2 here:
@@ -16,10 +16,10 @@
 // 'Minecraft Icon Version III.ico' for personal use only from
 // http://www.softicons.com/free-icons/game-icons/minecraft-icons-by-paul-schulerr/minecraft-iii-icon
 ///////////////////////////////////////////////////////////////////////////
-</nowiki>
-****************************
-***    Quick Start       ***
-****************************
+
+============================
+===    Quick Start       ===
+============================
 On first time use, let the config.ini be created. The installer will place
 the third party apps like mcmap2 & eihort in your folder:
 C:\Users\<USERAME>\Documents\MCMyVault
@@ -37,12 +37,12 @@ c:\Users\<USERNAME>\AppData\Local\MCMyVault
 [NOTE: v1.6.1.x+ Now stores all settings files in this local so multiple installations 
 to configure for any additional launchers like Tekkit etc. are no longer needed.]
 Non-administrators can install v1.5.1.9+
-****************************
-***     config.ini       ***
-****************************
+============================
+===     config.ini       ===
+============================
 If no config.ini is created, MCMyVault will create a default generic 
 config.ini. 
-*** SECTIONS AND KEYS ***
+=== SECTIONS AND KEYS ===
 [settings]
 minecraft: <fullpath to minecraft.exe>
 minecraft_saved: Will be auto detected; typically 'C:\Users\<USERAME>\AppData\Roaming\.minecraft\saves'
@@ -68,15 +68,15 @@ creating a shortcut, then pointing to the shortcut itself. For Example:
 minecraft_tools= C:\Users\<USERAME>\Documents\minecraft tools\minecraft tools.lnk
 RedstoneSimulator=C:\Users\<USERAME>\Documents\minecraft tools\RedstoneSimulator.url
 
-***********************************
-***     startupconfig.ini       ***
-***********************************
+===================================
+===     startupconfig.ini       ===
+===================================
 currentconfig: Tell MCMyVault what config to load at startup. Each profile will have its own ini file settings.
 The default is 'config.ini'
 
-****************************
-***    Backup Files      ***
-****************************
+============================
+===    Backup Files      ===
+============================
 The backup file must have the following format:
 <WORLDNAME>_<anythingelse>.zip
 
@@ -86,9 +86,9 @@ the folder will be deleted, and be replaced with the backup content.
 New in version 1.7.0.0+, after an extraction of a backup zip, it will make sure the 
 folders are in the correct location in the .minecraft\saved\<mapname>\ folder.
 
-****************************
-***    Testing Notes     ***
-****************************
+============================
+===    Testing Notes     ===
+============================
 Tested with Minecraft 1.7.5
 Tested with Minecraft 1.6.4
 Tested on Windows 7 64bit
@@ -96,23 +96,23 @@ Tested on Windows 8.1 Pro N
 
 Tested 'Send copy to cloud storage' feature with Dropbox and Google Drive
  
-****************************
-***  TROUBLESHOOTING     ***
-****************************
+============================
+===  TROUBLESHOOTING     ===
+============================
 ERROR: "Eihort Fatal Error: Failed to locate terrain/moon_phases.png"
 RESOLUTION:
 You may not have run Minecraft.exe yet on this computer; close MCMyVault and run Minecraft.exe and login; select Yes to download updates, then exit and run MCMyVault again
-***
+===
 ERROR: "Missing MSVCR100.dll" when running eihort.
 RESOLUTION:
 eihort requires Microsoft Visual C++ 2010 SP1 Redistributable Package so please download from Microsoft and install.
 64bit: http://www.microsoft.com/en-us/download/details.aspx?id=5555
 32bit: http://www.microsoft.com/en-us/download/details.aspx?id=8328
-***
+===
 ERROR: "Path not found" 
 RESOLUTION: 
 Please check your Settings tab and validate each location path. Click Save button and File -> Restart, then try again.
-***
+===
 "Show Hidden Files" setting may need to be enabled on your Windows 
 computer before running.
-***
+===
