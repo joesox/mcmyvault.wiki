@@ -9,8 +9,12 @@ More than a Minecraft (MC) Backup Manager, it also works with other MC utilites 
 
 ----
 *DOWNLOAD HERE:* [https://dl.dropboxusercontent.com/u/60712778/MCMyVaultsetup1_8_7_0.exe version1.8.7.0-DropBox]
-MD5: ed899611c28a8d08d7ce4130efd75219
-SHA1: fdbc60331bea70c698aa11eed73b37c449c41b57
+{
+|MD5: e52c2067c951df80a1aa9aa20ee7ea80
+|SHA1: 53b4732b93a348ef31c3492f4f968132d21f7f94
+|}
+
+
 ----
 ==Features:==
   * Create backups of your Minecraft worlds!
