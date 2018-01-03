@@ -8,7 +8,7 @@ More than a Minecraft (MC) Backup Manager, it also works with other MC utilites 
 
 
 ----
-*DOWNLOAD HERE:* [https://dl.dropboxusercontent.com/u/60712778/MCMyVaultsetup1_8_7_0.exe version1.8.7.0-DropBox]
+*DOWNLOAD HERE:* [https://www.dropbox.com/s/2ih8jv8g1cj5jf9/MCMyVaultsetup1_8_7_0.exe?dl=0 version1.8.7.0-DropBox]
 MD5: e52c2067c951df80a1aa9aa20ee7ea80
 SHA1: 53b4732b93a348ef31c3492f4f968132d21f7f94
 
